@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience and achievements | Ayush Anand</title>
+<meta name="description" content="Ayush Anand builds AI agents and full-stack products end to end, including RL environments with verifiers and reward design. Creator of leakkill (open source, on PyPI). Based in Jaipur, India.">
+<meta property="og:title" content="Ayush Anand | Full-stack and AI Engineer">
+<meta property="og:description" content="Full-stack and AI products built end to end and deployed live. Creator of leakkill, open source on PyPI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ayushanand27.github.io/">
+<style>
+:root{
+  --bg:#0a0a16; --panel:#12122a; --ink:#c9cbe0; --strong:#ffffff; --muted:#8e91b3; --line:#23234a;
+  --a1:#8b5cf6; --a2:#ec4899; --a3:#f59e0b; --a4:#22d3ee;
+  --grad:linear-gradient(90deg,#8b5cf6,#ec4899 55%,#f59e0b);
+  --chip-bg:rgba(139,92,246,.16); --chip-ink:#c4b5fd; --glow:rgba(236,72,153,.12);
+}
+:root[data-theme="light"]{
+  --bg:#fbfaff; --panel:#ffffff; --ink:#34364f; --strong:#14142b; --muted:#6a6d8c; --line:#e6e4f5;
+  --chip-bg:rgba(139,92,246,.10); --chip-ink:#6d28d9; --glow:rgba(139,92,246,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--muted);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(520px circle at var(--mx,70%) var(--my,15%),var(--glow),transparent 70%),
+             radial-gradient(700px circle at 0% 0%,rgba(139,92,246,.10),transparent 60%),
+             radial-gradient(700px circle at 100% 100%,rgba(34,211,238,.07),transparent 60%)}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--a2);color:#fff}
+.shell{position:relative;z-index:1;max-width:1140px;margin:0 auto;padding:0 24px}
+@media(min-width:1024px){.shell{display:flex;justify-content:space-between;gap:56px;padding:0 48px}}
+
+header.side{padding:56px 0 24px}
+@media(min-width:1024px){header.side{position:sticky;top:0;height:100vh;width:38%;max-width:370px;display:flex;flex-direction:column;justify-content:space-between;padding:88px 0 64px}}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--a4);border:1px solid rgba(34,211,238,.35);border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.status i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+header.side h1{margin:0;font-size:clamp(36px,5vw,46px);line-height:1.08;letter-spacing:-.025em;color:var(--strong)}
+header.side h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+header.side h2{margin:12px 0 0;font-size:19px;color:var(--strong);font-weight:600}
+header.side p.tag{margin:14px 0 0;max-width:320px}
+nav.spy{display:none;margin-top:40px}
+@media(min-width:1024px){nav.spy{display:block}}
+nav.spy a{display:flex;align-items:center;gap:14px;padding:7px 0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+nav.spy a::before{content:"";height:2px;width:30px;background:var(--line);border-radius:2px;transition:all .25s}
+nav.spy a:hover,nav.spy a.on{color:var(--strong)}
+nav.spy a:hover::before,nav.spy a.on::before{width:62px;background:var(--grad)}
+.side-foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:14px;font-weight:600}
+.side-foot a:hover{color:var(--a2)}
+.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.theme:hover{color:var(--strong);border-color:var(--a1)}
+
+main{padding:20px 0 96px}
+@media(min-width:1024px){main{width:60%;padding:88px 0}}
+section{margin-bottom:76px;scroll-margin-top:72px}
+section>h3.hd{position:sticky;top:0;z-index:3;margin:0 -24px 18px;padding:14px 24px;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(8px);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--strong)}
+@media(min-width:1024px){section>h3.hd{display:none}}
+p{margin:0 0 14px}
+b,strong{color:var(--strong);font-weight:600}
+.lk{color:var(--strong);font-weight:600;border-bottom:1px solid var(--a2)}
+.lk:hover{color:var(--a2)}
+
+.item{position:relative;padding:18px;margin:0 -18px 10px;border-radius:14px;border:1px solid transparent;transition:background .2s,border-color .2s,transform .2s}
+.item:hover{background:var(--panel);border-color:var(--line);transform:translateY(-1px)}
+.item h4{margin:0 0 4px;font-size:16.5px;color:var(--strong);font-weight:650}
+.item h4 small{font-weight:500;color:var(--muted);font-size:14px}
+.when{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.item p{font-size:14.5px;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:8px 0 0;list-style:none}
+.chips li{background:var(--chip-bg);color:var(--chip-ink);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:600}
+.chips li:nth-child(3n+2){background:rgba(236,72,153,.14);color:#f9a8d4}
+.chips li:nth-child(3n){background:rgba(34,211,238,.13);color:#67e8f9}
+:root[data-theme="light"] .chips li:nth-child(3n+2){color:#be185d}
+:root[data-theme="light"] .chips li:nth-child(3n){color:#0e7490}
+.links{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;font-weight:650;margin-top:12px}
+.links a{color:var(--strong);border-bottom:1px solid var(--a1)}
+.links a:hover{color:var(--a2);border-color:var(--a2)}
+.links .note{font-weight:500;color:var(--muted)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle;background:var(--grad);color:#fff}
+
+.now{display:grid;gap:12px}
+.now div{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:14px 16px;font-size:14.5px}
+.now b{display:block;margin-bottom:2px}
+
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 22px}
+.stat div{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:12px 10px;text-align:center}
+.stat strong{display:block;font-size:22px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:12px}
+
+ul.facts{padding-left:18px;margin:0}
+ul.facts li{margin:9px 0;font-size:15px}
+ul.facts li::marker{color:var(--a2)}
+.more{display:grid;gap:8px;margin-top:8px}
+.more a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:14px;transition:border-color .2s,background .2s}
+.more a:hover{border-color:var(--a2);background:var(--panel)}
+.more b{color:var(--strong)}
+details summary{cursor:pointer;margin:16px 0 4px;font-size:14px;color:var(--strong)}
+h5{margin:24px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--strong)}
+dl.sk{margin:0}
+dl.sk dt{color:var(--strong);font-weight:600;margin-top:12px;font-size:15px}
+dl.sk dd{margin:2px 0 0;font-size:14.5px}
+.cta{display:inline-block;margin-top:6px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:15px;color:#fff;background:var(--grad);box-shadow:0 8px 28px -8px rgba(236,72,153,.6);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+footer{font-size:13px;margin-top:44px}
+
+/* ---- effects ---- */
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:50}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.item{transform-style:preserve-3d;will-change:transform}
+.item.tilt{transition:transform .08s linear,background .2s,border-color .2s}
+.item::after{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(260px circle at var(--ix,50%) var(--iy,50%),rgba(236,72,153,.13),transparent 70%)}
+.item:hover::after{opacity:1}
+.caret{display:inline-block;width:2px;height:1em;background:var(--a2);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+header.side h1 span{background-size:200% 100%;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.cta{position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s}
+.cta:hover::after{transform:translateX(120%)}
+.stat div{transition:transform .25s,border-color .25s}
+.stat div:hover{transform:translateY(-4px);border-color:var(--a2)}
+@media (prefers-reduced-motion: reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  header.side h1 span,.status i,.caret{animation:none}
+  #bg{display:none}
+  html{scroll-behavior:auto}
+}
+
+.proof{display:grid;gap:10px}
+.proof div{display:grid;grid-template-columns:150px 1fr;gap:14px;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:12px 16px;font-size:14.5px}
+.proof b{color:var(--strong)}
+.proof a{color:var(--strong);border-bottom:1px solid var(--a1)}
+.proof a:hover{color:var(--a2);border-color:var(--a2)}
+@media(max-width:520px){.proof div{grid-template-columns:1fr;gap:2px}}
+.live{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.live a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:650;color:var(--strong);transition:border-color .2s,background .2s}
+.live a::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e}
+.live a:hover{border-color:var(--a2);background:var(--panel)}
+
+/* popup details */
+.item.card{cursor:pointer}
+.item.card .sum{font-size:14px;margin:0 0 8px}
+.item.card .more-cue{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--a2);letter-spacing:.02em}
+.item.card:hover .more-cue{text-decoration:underline}
+.item.card .chips{margin-top:6px}
+.more a{cursor:pointer}
+dialog#dlg{border:1px solid var(--line);border-radius:18px;padding:0;background:var(--panel);color:var(--ink);width:min(660px,92vw);max-height:86vh;overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog#dlg::backdrop{background:rgba(5,5,15,.62);backdrop-filter:blur(6px)}
+dialog#dlg[open]{animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+#dlg .dlg-in{padding:28px 28px 24px}
+#dlg h4{margin:0 0 6px;font-size:22px;line-height:1.25;color:var(--strong)}
+#dlg h4 small{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:4px}
+#dlg p{font-size:15.5px;line-height:1.7;margin:12px 0}
+#dlg .x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--strong);font-size:18px;line-height:1;cursor:pointer;z-index:2}
+#dlg .x:hover{border-color:var(--a2);color:var(--a2)}
+#dlg .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#dlg .btns a{padding:9px 16px;border-radius:10px;font-weight:650;font-size:14px;border:1px solid var(--line);color:var(--strong)}
+#dlg .btns a.pri{background:var(--grad);border-color:transparent;color:#fff}
+#dlg .btns a:hover{border-color:var(--a2)}
+@media(max-width:1023.98px){nav.spy{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:22px}nav.spy a{padding:4px 0;font-size:11px;letter-spacing:.1em}nav.spy a::before{width:14px}nav.spy a.on::before{width:26px}}
+@media(min-width:1024px){section>h3.hd{display:block}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="shell">
+  <header class="side">
+    <div>
+      <div class="status"><i></i> Open to internships</div>
+      <h1><span>Ayush Anand</span></h1>
+      <h2><span id="role">Full-stack and AI engineer</span><span class="caret" aria-hidden="true"></span></h2>
+      <p class="tag">I build AI agents, and the checks that prove they did the job right.</p>
+      <nav class="spy" aria-label="Pages">
+        <a href="index.html">Home</a>
+        <a href="rl.html">RL and agents</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html" class="on" aria-current="page">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="side-foot">
+      <a href="https://github.com/ayushanand27">GitHub</a>
+      <a href="https://linkedin.com/in/ayush-anand-457569221">LinkedIn</a>
+      <a href="mailto:ayushanandchoudhary543@gmail.com">Email</a>
+      <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="experience">
+      <h3 class="hd">Experience</h3>
+
+      <div class="item rv">
+        <div class="when">Apr 2026 to Jun 2026</div>
+        <h4>GenAI Fullstack Intern <small><a class="lk" href="https://smartskale.tech/">SmartSkale</a></small></h4>
+        <p>Built and deployed a full-stack interview platform on AWS EC2 with Nginx, HTTPS and JWT-based candidate and recruiter roles. Wrote database migrations with Alembic and added proctoring, speech transcription and a code-execution service, backed by unit and integration tests.</p>
+        <ul class="chips"><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Alembic</li><li>AWS EC2</li><li>Nginx</li></ul>
+        <div class="links"><a href="https://ai-interview-bot.duckdns.org">Live</a><a href="https://github.com/ayushanand27/AI-interview-bot">Code</a></div>
+      </div>
+
+      <div class="item rv">
+        <div class="when">Feb 2026 to Jul 2026</div>
+        <h4>Salesforce Launchpad Trainee <small><a class="lk" href="https://www.pwc.in/">PwC Acceleration Center India</a></small></h4>
+        <p>Six-month programme at PwC Acceleration Center India covering Generative AI and modern data systems, with hands-on Salesforce Trailhead activities.</p>
+      </div>
+    </section>
+    <section id="achievements">
+      <h3 class="hd">Achievements</h3>
+      <ul class="facts">
+        <li><b>Kaggle Assessment for Celebal's DS hiring (MUJ):</b> rank 1 on the final leaderboard, sensor anomaly classification with an XGBoost and LightGBM ensemble.</li>
+        <li><b>HackerRank Orchestrate, October 2026:</b> final rank #260 of 4,094 for building and deploying an AI agent.</li>
+        <li><b>Deloitte Hacksplosion:</b> reached the Architect round with an ISO 37001 compliance chatbot and earned the GenW.AI Architect certification.</li>
+        <li><b>Hackathons entered:</b> SEBI TechSprint (Nirdesh), Smart India Hackathon 2026, Tata InnoVent-27, Razorpay AI Buildathon.</li>
+        <li><b>Dean's Award</b> four times at Manipal University Jaipur.</li>
+      </ul>
+    </section>
+    <section id="certs">
+      <h3 class="hd">Certifications</h3>
+      <h5>Industry</h5>
+      <ul class="facts">
+        <li>Advisory Launchpad Trainee, Salesforce track, PwC Acceleration Center India (Aug 2026)</li>
+        <li>GenW.AI Architect, Deloitte (Jul 2026)</li>
+        <li>Gen AI Career Pathway, SmartSkale (Jun 2026)</li>
+        <li>Deloitte Australia Data Analytics Job Simulation, Forage (Oct 2025)</li>
+        <li>Virtual Internship, AI and Data Analytics (Green Skills), AICTE, Edunet Foundation and Shell India (May 2025)</li>
+        <li>HackerRank: Software Engineer, Software Engineer Intern, JavaScript (Intermediate), SQL (Basic), CSS (Basic)</li>
+      </ul>
+      <details>
+      <summary>Show more certifications</summary>
+      <h5>AI and data</h5>
+      <ul class="facts">
+        <li>Introduction to Big Data with Spark and Hadoop, IBM</li>
+        <li>Introduction to Machine Learning, Duke University</li>
+        <li>Google Cloud: Transformer Models and BERT, Generative AI Explorer (Vertex AI), Prompt Design in Vertex AI, Responsible AI, Introduction to Large Language Models, Introduction to Generative AI</li>
+      </ul>
+      <h5>Web, systems and fundamentals</h5>
+      <ul class="facts">
+        <li>React Basics, Meta · Single Page Web Applications with AngularJS, Johns Hopkins University</li>
+        <li>Red Hat System Administration I (RH124) and II (RH134)</li>
+        <li>CCNA: Introduction to Networks, Cisco</li>
+        <li>NPTEL: Design and Analysis of Algorithms, Database Management System, Programming in Modern C++</li>
+        <li>C for Everyone, UC Santa Cruz · Exploring C, University of Michigan · Algorithms, Data Collection and Starting to Code, University of Colorado</li>
+        <li>Introduction to Software Engineering, IBM · Foundations of Project Management and UX Design, Google</li>
+        <li>Digital Systems: From Logic Gates to Processors, Universitat Autonoma de Barcelona · Microcontroller and Industrial Applications, L&amp;T EduTech</li>
+      </ul>
+      </details>
+      <p style="margin-top:14px"><a class="lk" href="https://linkedin.com/in/ayush-anand-457569221">See all on LinkedIn</a></p>
+    </section>
+    <section>
+      <div class="btns"><a href="index.html">&larr; Home</a><a class="pri" href="index.html#contact">Contact me</a></div>
+    </section>
+
+      <footer>Designed and written by Ayush Anand. Jaipur, India.</footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t);}catch(e){}
+  if(!root.getAttribute('data-theme')&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)root.setAttribute('data-theme','light');
+  document.getElementById('theme').addEventListener('click',function(){
+    var n=root.getAttribute('data-theme')==='light'?'dark':'light';
+    root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n);}catch(e){}
+  });
+  window.addEventListener('pointermove',function(e){root.style.setProperty('--mx',e.clientX+'px');root.style.setProperty('--my',e.clientY+'px');},{passive:true});
+
+  /* ---- effects ---- */
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar=document.getElementById('bar');
+  function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%';}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  /* reveal on scroll */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    rv.forEach(function(el){io.observe(el);});
+  }else{rv.forEach(function(el){el.classList.add('in');});}
+
+  /* count-up */
+  [].slice.call(document.querySelectorAll('[data-count]')).forEach(function(el){
+    var end=+el.getAttribute('data-count'),suf=el.getAttribute('data-suf')||'';
+    if(reduce)return;
+    var started=false;
+    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+(p>=1?suf:'');if(p<1)requestAnimationFrame(f);})(t0);o.disconnect();}});
+    o.observe(el);
+  });
+
+  /* typed role */
+  var roleEl=document.getElementById('role');
+  if(roleEl&&!reduce){
+    var roles=['Full-stack and AI engineer','React and Next.js developer','FastAPI and Node.js backend builder','Open-source tool maker','RL environment and verifier builder'],ri=0,ci=roles[0].length,del=true;
+    (function tick(){
+      var w=roles[ri];
+      if(del){ci--;roleEl.textContent=w.slice(0,ci);if(ci===0){del=false;ri=(ri+1)%roles.length;}setTimeout(tick,35);}
+      else{var nw=roles[ri];ci++;roleEl.textContent=nw.slice(0,ci);if(ci>=nw.length){del=true;setTimeout(tick,2200);}else setTimeout(tick,55);}
+    })();
+    setTimeout(function(){},0);
+  }
+
+  /* 3D tilt and per-card glow */
+  if(!reduce&&matchMedia('(hover:hover)').matches){
+    [].slice.call(document.querySelectorAll('.item')).forEach(function(c){
+      c.addEventListener('pointermove',function(e){
+        var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+        c.style.setProperty('--ix',x+'px');c.style.setProperty('--iy',y+'px');
+        c.classList.add('tilt');
+        c.style.transform='perspective(900px) rotateX('+(((y/r.height)-.5)*-4).toFixed(2)+'deg) rotateY('+(((x/r.width)-.5)*4).toFixed(2)+'deg) translateY(-2px)';
+      });
+      c.addEventListener('pointerleave',function(){c.classList.remove('tilt');c.style.transform='';});
+    });
+  }
+
+  /* particle network background */
+  var cv=document.getElementById('bg');
+  if(cv&&!reduce){
+    var cx=cv.getContext('2d'),W,H,pts=[],N=0,mx=-999,my=-999;
+    function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;N=Math.min(70,Math.floor(W*H/22000));pts=[];for(var i=0;i<N;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});}
+    size();addEventListener('resize',size);
+    addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;},{passive:true});
+    function dark(){return root.getAttribute('data-theme')!=='light';}
+    (function draw(){
+      cx.clearRect(0,0,W,H);
+      var base=dark()?'139,92,246':'109,40,217';
+      for(var i=0;i<N;i++){
+        var p=pts[i];p.x+=p.vx;p.y+=p.vy;
+        if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+        cx.fillStyle='rgba('+base+',.7)';cx.beginPath();cx.arc(p.x,p.y,1.4,0,6.283);cx.fill();
+        for(var j=i+1;j<N;j++){var q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;
+          if(d<14000){cx.strokeStyle='rgba('+base+','+(0.22*(1-d/14000)).toFixed(3)+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke();}}
+        var mdx=p.x-mx,mdy=p.y-my,md=mdx*mdx+mdy*mdy;
+        if(md<20000){cx.strokeStyle='rgba(236,72,153,'+(0.45*(1-md/20000)).toFixed(3)+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mx,my);cx.stroke();}
+      }
+      requestAnimationFrame(draw);
+    })();
+  }
+})();
+</script>
+<dialog id="dlg" aria-label="Details"><button class="x" type="button" aria-label="Close">&times;</button><div class="dlg-in"></div></dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),box=dlg.querySelector('.dlg-in');
+  function open(html){box.innerHTML=html;document.body.style.overflow='hidden';
+    if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}dlg.scrollTop=0;}
+  function close(){if(dlg.close){dlg.close()}else{dlg.removeAttribute('open')}document.body.style.overflow='';}
+  dlg.querySelector('.x').addEventListener('click',close);
+  dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+  dlg.addEventListener('close',function(){document.body.style.overflow=''});
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  [].slice.call(document.querySelectorAll('#experience .item,#projects>.item')).forEach(function(it){
+    var h=it.querySelector('h4'),p=it.querySelector('p'),when=it.querySelector('.when'),chips=it.querySelector('.chips'),links=it.querySelector('.links');
+    if(!h||!p)return;
+    var full='<h4>'+h.innerHTML+'</h4>'+(when?'<div class="when">'+when.innerHTML+'</div>':'')+'<p>'+p.innerHTML+'</p>'+(chips?chips.outerHTML:'')+(links?links.outerHTML:'');
+    var txt=p.textContent.trim();var m=txt.match(/^.{40,150}?[.!?](\s|$)/);var sum=m?m[0].trim():(txt.length>150?txt.slice(0,147)+'...':txt);
+    var small=chips?[].slice.call(chips.children,0,4).map(function(c){return '<li>'+c.innerHTML+'</li>'}).join(''):'';
+    it.innerHTML=(when?'<div class="when">'+when.innerHTML+'</div>':'')+'<h4>'+h.innerHTML+'</h4><p class="sum">'+esc(sum)+'</p>'+(small?'<ul class="chips">'+small+'</ul>':'')+'<span class="more-cue">View details &rarr;</span>';
+    it.classList.add('card');it.setAttribute('tabindex','0');it.setAttribute('role','button');
+    it.addEventListener('click',function(e){if(e.target.closest('a'))return;open(full)});
+    it.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(full)}});
+  });
+  [].slice.call(document.querySelectorAll('.more a')).forEach(function(a){
+    var b=a.querySelector('b');if(!b)return;
+    var title=b.textContent;var rest=a.innerHTML.replace(b.outerHTML,'').trim();
+    var href=a.getAttribute('href');var live=/t\.me|vercel|onrender|streamlit/.test(href);
+    var label=/t\.me/.test(href)?'Open on Telegram':'View on GitHub';
+    a.setAttribute('href',href);
+    var plain=rest.replace(/<[^>]+>/g,'').trim();var mm=plain.match(/^.{30,95}?[.!?](\s|$)/);var short=mm?mm[0].trim():(plain.length>95?plain.slice(0,92)+'...':plain);
+    a.innerHTML='<b>'+esc(title)+'</b> <span style="display:block;font-size:13px;margin-top:2px">'+esc(short)+'</span>';
+    a.addEventListener('click',function(e){e.preventDefault();
+      open('<h4>'+esc(title)+'</h4><p>'+rest+'</p><div class="btns"><a class="pri" href="'+href+'" target="_blank" rel="noopener">'+label+'</a></div>')});
+  });
+})();
+</script>
+</body>
+</html>
