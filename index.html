@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayush Anand | Full-stack and AI Engineer</title>
-<meta name="description" content="Ayush Anand builds full-stack and AI products end to end, from the database and API to a live link. Creator of leakkill (open source, on PyPI). Based in Jaipur, India.">
+<meta name="description" content="Ayush Anand builds AI agents and full-stack products end to end, including RL environments with verifiers and reward design. Creator of leakkill (open source, on PyPI). Based in Jaipur, India.">
 <meta property="og:title" content="Ayush Anand | Full-stack and AI Engineer">
 <meta property="og:description" content="Full-stack and AI products built end to end and deployed live. Creator of leakkill, open source on PyPI.">
 <meta property="og:type" content="website">
@@ -174,9 +174,10 @@ dialog#dlg[open]{animation:pop .22s ease-out}
       <div class="status"><i></i> Open to internships</div>
       <h1><span>Ayush Anand</span></h1>
       <h2><span id="role">Full-stack and AI engineer</span><span class="caret" aria-hidden="true"></span></h2>
-      <p class="tag">I build products end to end, from the database and API to a deployed link.</p>
+      <p class="tag">I build AI agents, and the checks that prove they did the job right.</p>
       <nav class="spy" aria-label="Sections">
         <a href="#about">About</a>
+        <a href="#rl">RL and agents</a>
         <a href="#stack">Stack proof</a>
         <a href="#now">Right now</a>
         <a href="#experience">Experience</a>
@@ -208,10 +209,38 @@ dialog#dlg[open]{animation:pop .22s ease-out}
     </section>
 
 
+    <section id="rl">
+      <h3 class="hd">RL environments and agents</h3>
+      <p>Environments where an AI agent's answer is checked against evidence, with rewards that are hard to game.</p>
+
+      <div class="item rv">
+        <h4>Deletion-Check Gym <span class="badge">RL environment</span></h4>
+        <p>An agent must decide if a user's account deletion is really complete, using only the evidence it is given. A verifier works out the right answer, and the reward pays only for a correct decision backed by real evidence. A false "complete" costs <b>-3.0</b>.</p>
+        <p>Agents that drop unclear records or cite fake evidence score <b>below zero</b>; the reference agent scores <b>1.00 on 40 cases</b>. Also has a multi-step mode, a coding-agent benchmark graded on held-out cases, real LLM runs and <b>68 tests</b>.</p>
+        <ul class="chips"><li>Python</li><li>RL environment</li><li>Verifier</li><li>Reward design</li><li>LLM evaluation</li></ul>
+        <div class="links"><a href="https://github.com/ayushanand27/deletion-check-gym">Code</a></div>
+      </div>
+
+      <div class="item rv">
+        <h4>Deletion-audit agent <span class="badge">HackerRank Orchestrate</span></h4>
+        <p>Reads logs, SQL, JSON, PDFs and screenshots to decide if a data deletion request is complete, with evidence for each finding. A fixed rule engine decides; an LLM reviewer with read-only tools can only confirm or flag. <b>100%</b> status accuracy on the public sample, final rank <b>#260 of 4,094</b>.</p>
+        <ul class="chips"><li>Python</li><li>AI agents</li><li>Tool use</li><li>OCR</li></ul>
+        <div class="links"><a href="https://github.com/ayushanand27/hackerank_orchestrate_2026">Code</a></div>
+      </div>
+
+      <div class="item rv">
+        <h4>pipeline-medic</h4>
+        <p>When a CI build fails, it reads the logs, finds the cause, checks the fix and opens a pull request. If it cannot fix it safely, it opens an issue instead. Every planned change passes guardrails in code first.</p>
+        <ul class="chips"><li>Python</li><li>GitHub Actions</li><li>LangChain</li></ul>
+        <div class="links"><a href="https://github.com/ayushanand27/pipeline-medic">Code</a></div>
+      </div>
+    </section>
+
     <section id="stack">
       <h3 class="hd">Stack proof</h3>
       <p>Every skill below is backed by something deployed or on GitHub that you can open.</p>
       <div class="proof rv">
+        <div><b>AI agents and evaluation</b><span>A verifier and a reward that catches cheating agents in <a href="https://github.com/ayushanand27/deletion-check-gym">Deletion-Check Gym</a>, and an agent whose LLM reviewer can only confirm or flag in the <a href="https://github.com/ayushanand27/hackerank_orchestrate_2026">deletion-audit agent</a>.</span></div>
         <div><b>Node.js and TypeScript</b><span>Email job scheduler on Express and TypeScript with a typed API, and xHire on Node.js with Prisma.</span></div>
         <div><b>MySQL and databases</b><span>MySQL for the scheduler's job records, PostgreSQL in xHire and SMRA, Redis counters for rate limits, and Elasticsearch for email search.</span></div>
         <div><b>API design and docs</b><span>Documented REST APIs with interactive docs. <a href="https://nirdesh-backend.onrender.com/docs">Nirdesh API docs</a></span></div>
@@ -225,10 +254,11 @@ dialog#dlg[open]{animation:pop .22s ease-out}
     <section id="now">
       <h3 class="hd">Right now</h3>
       <div class="now rv">
-        <div><b>Job search</b>Looking for a software engineering internship, ideally full-stack or backend, starting soon.</div>
-        <div><b>Kaggle: Name That LLM</b>Competing solo in a contest to identify which of 18 language models wrote a passage. Final deadline is 13 January 2027.</div>
-        <div><b>Open source: leakkill</b>Maintaining a free tool that finds leaked API keys, checks whether they still work, and revokes them.</div>
-        <div><b>Just shipped</b>An email job scheduler on BullMQ and Redis for the Outbox Labs take-home, with Slack alerts and a queue dashboard.</div>
+        <div><b>Nov 2026</b>In the next round of the HackerRank RL Gym Hackathon.</div>
+        <div><b>Nov 2026</b>Shipped <a href="https://github.com/ayushanand27/deletion-check-gym">Deletion-Check Gym</a>, an RL environment whose reward catches cheating agents.</div>
+        <div><b>Oct 2026</b>Ranked #260 of 4,094 in HackerRank Orchestrate with an AI deletion-audit agent.</div>
+        <div><b>Ongoing</b>Competing solo in Kaggle's Name That LLM, and maintaining <a href="https://github.com/ayushanand27/leakkill">leakkill</a>.</div>
+        <div><b>Open to</b>Engineering internships in AI agents, backend or full-stack, starting soon.</div>
       </div>
     </section>
 
@@ -444,7 +474,7 @@ dialog#dlg[open]{animation:pop .22s ease-out}
   /* typed role */
   var roleEl=document.getElementById('role');
   if(roleEl&&!reduce){
-    var roles=['Full-stack and AI engineer','React and Next.js developer','FastAPI and Node.js backend builder','Open-source tool maker'],ri=0,ci=roles[0].length,del=true;
+    var roles=['Full-stack and AI engineer','React and Next.js developer','FastAPI and Node.js backend builder','Open-source tool maker','RL environment and verifier builder'],ri=0,ci=roles[0].length,del=true;
     (function tick(){
       var w=roles[ri];
       if(del){ci--;roleEl.textContent=w.slice(0,ci);if(ci===0){del=false;ri=(ri+1)%roles.length;}setTimeout(tick,35);}
